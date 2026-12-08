@@ -1,0 +1,13 @@
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {1}Pendahuluan}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Latar belakang}{2}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Tujuan}{2}{subsection.1.2}%
+\contentsline {section}{\numberline {2}Dataset dan Analisis Awal}{2}{section.2}%
+\contentsline {section}{\numberline {3}Metode Pengolahan Sinyal}{3}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Convolution dan baseline}{3}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Filter frekuensi}{3}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Spektrum dan kompensasi}{3}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Desain Validasi}{3}{section.4}%
+\contentsline {section}{\numberline {5}Hasil}{5}{section.5}%
+\contentsline {section}{\numberline {6}Pembahasan dan Limitasi}{5}{section.6}%
+\contentsline {section}{\numberline {7}Kesimpulan}{7}{section.7}%

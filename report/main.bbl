@@ -1,0 +1,25 @@
+\begin{thebibliography}{1}
+
+\bibitem{oppenheim2010}
+Alan~V. Oppenheim and Ronald~W. Schafer.
+\newblock {\em Discrete-Time Signal Processing}.
+\newblock Pearson, 3 edition, 2010.
+
+\bibitem{scikit2026}
+Fabian Pedregosa et~al.
+\newblock Scikit-learn: Machine learning in python.
+\newblock {\em Journal of Machine Learning Research}, 12:2825--2830, 2011.
+
+\bibitem{virtanen2020}
+Pauli Virtanen et~al.
+\newblock Scipy 1.0: Fundamental algorithms for scientific computing in python.
+\newblock {\em Nature Methods}, 17:261--272, 2020.
+
+\bibitem{welch1967}
+Peter~D. Welch.
+\newblock The use of fast fourier transform for the estimation of power
+  spectra.
+\newblock {\em IEEE Transactions on Audio and Electroacoustics}, 15(2):70--73,
+  1967.
+
+\end{thebibliography}

@@ -1,0 +1,71 @@
+# {"dataset": "P8", "name": "carrot7_tgs2602", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "tgs2602", "time_origin_utc": "2025-10-08T17:07:51+00:00", "source_file": "tgs2602-gas-carrot.csv", "target_may_vary": true}}
+time,tgs2602,target_label
+0.0,0.034,Fresh
+69.0,0.036000000000000004,Fresh
+134.0,0.036000000000000004,Fresh
+199.0,0.036000000000000004,Fresh
+283.0,0.036000000000000004,Fresh
+348.0,0.036000000000000004,Fresh
+68706.0,0.038,Fresh
+68778.0,0.038,Fresh
+68844.0,0.036000000000000004,Fresh
+68911.0,0.038,Fresh
+68976.0,0.038,Fresh
+69045.0,0.036000000000000004,Fresh
+149749.0,0.038,Intermediate fresh
+149816.0,0.038,Intermediate fresh
+149914.0,0.038,Intermediate fresh
+150005.0,0.038,Intermediate fresh
+150094.0,0.038,Intermediate fresh
+150164.0,0.038,Intermediate fresh
+150238.0,0.038,Intermediate fresh
+150313.0,0.038,Intermediate fresh
+150385.0,0.038,Intermediate fresh
+150454.0,0.038,Intermediate fresh
+150535.0,0.038,Intermediate fresh
+150600.0,0.038,Intermediate fresh
+236929.0,0.038,Intermediate fresh
+236994.0,0.04,Intermediate fresh
+237066.0,0.04,Intermediate fresh
+237130.0,0.042,Intermediate fresh
+237195.0,0.04,Intermediate fresh
+237267.0,0.042,Intermediate fresh
+237340.0,0.042,Intermediate fresh
+237414.0,0.042,Intermediate fresh
+237485.0,0.042,Intermediate fresh
+237552.0,0.042,Intermediate fresh
+237639.0,0.042,Intermediate fresh
+237710.0,0.042,Intermediate fresh
+237781.0,0.042,Intermediate fresh
+237845.0,0.044,Intermediate fresh
+237912.0,0.042,Intermediate fresh
+237976.0,0.044,Intermediate fresh
+320006.0,0.038,Intermediate fresh
+320073.0,0.04,Intermediate fresh
+320138.0,0.04,Intermediate fresh
+320207.0,0.044,Intermediate fresh
+320271.0,0.044,Intermediate fresh
+320343.0,0.044,Intermediate fresh
+320415.0,0.042,Intermediate fresh
+320483.0,0.044,Intermediate fresh
+320558.0,0.046,Intermediate fresh
+408808.0,0.038,Intermediate fresh
+408879.0,0.042,Intermediate fresh
+408946.0,0.042,Intermediate fresh
+409011.0,0.042,Intermediate fresh
+409075.0,0.044,Intermediate fresh
+409148.0,0.044,Intermediate fresh
+409221.0,0.044,Intermediate fresh
+495256.0,0.048,Rotten
+495325.0,0.058,Rotten
+495398.0,0.06,Rotten
+495463.0,0.058,Rotten
+495533.0,0.06,Rotten
+495598.0,0.056,Rotten
+584641.0,0.056,Rotten
+584793.0,0.068,Rotten
+584879.0,0.078,Rotten
+584944.0,0.08,Rotten
+585021.0,0.078,Rotten
+692130.0,0.06,Rotten
+692206.0,0.064,Rotten

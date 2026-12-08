@@ -1,0 +1,207 @@
+{
+  "datasets": {
+    "P1": {
+      "record_count": 12,
+      "signal_rows": 26640,
+      "channel_counts": [
+        11
+      ],
+      "record_lengths": {
+        "min": 2220,
+        "max": 2220
+      },
+      "labels": {},
+      "nonfinite_signal_values": 0,
+      "warnings": []
+    },
+    "P2": {
+      "record_count": 420,
+      "signal_rows": 32400,
+      "channel_counts": [
+        10
+      ],
+      "record_lengths": {
+        "min": 60,
+        "max": 120
+      },
+      "labels": {
+        "S000": 60,
+        "S010": 60,
+        "S025": 60,
+        "S050": 60,
+        "S075": 60,
+        "S090": 60,
+        "S100": 60
+      },
+      "nonfinite_signal_values": 0,
+      "warnings": [
+        "S010 and S090 files contain 120 rows although the dataset PDF states 60; rows preserved."
+      ]
+    },
+    "P3": {
+      "record_count": 420,
+      "signal_rows": 126000,
+      "channel_counts": [
+        7
+      ],
+      "record_lengths": {
+        "min": 300,
+        "max": 300
+      },
+      "labels": {
+        "Explosives": 243,
+        "No_explosives": 177
+      },
+      "nonfinite_signal_values": 0,
+      "warnings": []
+    },
+    "P4": {
+      "record_count": 1,
+      "signal_rows": 3800,
+      "channel_counts": [
+        56
+      ],
+      "record_lengths": {
+        "min": 3800,
+        "max": 3800
+      },
+      "labels": {},
+      "nonfinite_signal_values": 0,
+      "warnings": [
+        "Workbook contains one 3800x56 table grouped under eight IDA headers; PDF describes 80-point responses. Labels and sampling interval are unresolved; values are preserved as an unlabeled table."
+      ]
+    },
+    "P5": {
+      "record_count": 99,
+      "signal_rows": 1485,
+      "channel_counts": [
+        30
+      ],
+      "record_lengths": {
+        "min": 15,
+        "max": 15
+      },
+      "labels": {
+        "1": 9,
+        "10": 9,
+        "11": 9,
+        "2": 9,
+        "3": 9,
+        "4": 9,
+        "5": 9,
+        "6": 9,
+        "7": 9,
+        "8": 9,
+        "9": 9
+      },
+      "nonfinite_signal_values": 0,
+      "warnings": []
+    },
+    "P6": {
+      "record_count": 419,
+      "signal_rows": 609374,
+      "channel_counts": [
+        46
+      ],
+      "record_lengths": {
+        "min": 1451,
+        "max": 1468
+      },
+      "labels": {
+        "anqi": 30,
+        "ben": 30,
+        "bingtong": 30,
+        "jiaben": 30,
+        "jiaquan": 30,
+        "silvyixi": 30,
+        "siqingfunan": 30,
+        "yibingcun": 30,
+        "yichun": 30,
+        "yiquan": 30,
+        "yisuan": 30,
+        "yisuanyizhi": 29,
+        "zhengdingan": 30,
+        "zhengjiwan": 30
+      },
+      "nonfinite_signal_values": 0,
+      "warnings": [
+        "P6 timestamp stream contains duplicate, skipped, and out-of-order seconds; original order retained."
+      ]
+    },
+    "P7": {
+      "record_count": 35,
+      "signal_rows": 52535,
+      "channel_counts": [
+        10
+      ],
+      "record_lengths": {
+        "min": 1501,
+        "max": 1501
+      },
+      "labels": {
+        "1": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "2": 1,
+        "20": 1,
+        "21": 1,
+        "22": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "3": 1,
+        "30": 1,
+        "31": 1,
+        "32": 1,
+        "33": 1,
+        "34": 1,
+        "35": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "nonfinite_signal_values": 0,
+      "warnings": [
+        "P7 samples are grouped by their documented label; time sampling is unknown."
+      ]
+    },
+    "P8": {
+      "record_count": 276,
+      "signal_rows": 18174,
+      "channel_counts": [
+        1,
+        6
+      ],
+      "record_lengths": {
+        "min": 2,
+        "max": 163
+      },
+      "labels": {
+        "Ripe": 12,
+        "Unripe": 3
+      },
+      "nonfinite_signal_values": 0,
+      "warnings": [
+        "20 product-sensor series have no target field; missing labels preserved.",
+        "P8 timestamps are irregular; resampling is required before frequency-domain analysis.",
+        "P8 `level` values are preserved separately and are not assumed equivalent to `label`."
+      ]
+    }
+  },
+  "format": "unified-csv-v1"
+}

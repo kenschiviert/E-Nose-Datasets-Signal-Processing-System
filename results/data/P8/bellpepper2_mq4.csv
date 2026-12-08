@@ -1,0 +1,124 @@
+# {"dataset": "P8", "name": "bellpepper2_mq4", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "mq4", "time_origin_utc": "2025-10-18T16:38:27+00:00", "source_file": "mq4-gas-bellpepper.csv", "target_may_vary": true}}
+time,mq4,target_label
+0.0,0.036000000000000004,Fresh
+74.0,0.136,Fresh
+150.0,0.136,Fresh
+221.0,0.136,Fresh
+46302.0,0.036000000000000004,Fresh
+46367.0,0.134,Fresh
+46437.0,0.134,Fresh
+46516.0,0.134,Fresh
+155982.0,0.038,Fresh
+156048.0,0.134,Fresh
+156183.0,0.134,Fresh
+239382.0,0.036000000000000004,Fresh
+239449.0,0.134,Fresh
+239516.0,0.136,Fresh
+239587.0,0.136,Fresh
+333411.0,0.036000000000000004,Fresh
+333480.0,0.136,Fresh
+333545.0,0.138,Fresh
+333616.0,0.138,Fresh
+432388.0,0.214,Fresh
+432452.0,0.136,Fresh
+432516.0,0.138,Fresh
+432580.0,0.136,Fresh
+432644.0,0.136,Fresh
+527023.0,0.222,Fresh
+527964.0,0.244,Fresh
+528028.0,0.138,Fresh
+528092.0,0.138,Fresh
+528156.0,0.138,Fresh
+528221.0,0.138,Fresh
+608976.0,0.22,Fresh
+609042.0,0.14,Fresh
+609106.0,0.14,Fresh
+693637.0,0.04,Fresh
+693702.0,0.136,Fresh
+693766.0,0.136,Fresh
+693830.0,0.136,Fresh
+693896.0,0.136,Fresh
+693964.0,0.136,Fresh
+694028.0,0.136,Fresh
+694092.0,0.136,Fresh
+780340.0,0.04,Intermediate fresh
+780405.0,0.136,Intermediate fresh
+780469.0,0.136,Intermediate fresh
+780533.0,0.136,Intermediate fresh
+780597.0,0.136,Intermediate fresh
+819978.0,0.218,Intermediate fresh
+820050.0,0.134,Intermediate fresh
+820116.0,0.134,Intermediate fresh
+820187.0,0.132,Intermediate fresh
+820263.0,0.132,Intermediate fresh
+933510.0,0.14,Intermediate fresh
+933576.0,0.142,Intermediate fresh
+933643.0,0.142,Intermediate fresh
+933708.0,0.142,Intermediate fresh
+996461.0,0.22,Intermediate fresh
+996535.0,0.128,Intermediate fresh
+996630.0,0.128,Intermediate fresh
+996698.0,0.128,Intermediate fresh
+996772.0,0.128,Intermediate fresh
+997006.0,0.026000000000000002,Intermediate fresh
+1114448.0,0.24,Intermediate fresh
+1114520.0,0.13,Intermediate fresh
+1114595.0,0.13,Intermediate fresh
+1114680.0,0.13,Intermediate fresh
+1169895.0,0.228,Intermediate fresh
+1169962.0,0.12400000000000001,Intermediate fresh
+1170031.0,0.12400000000000001,Intermediate fresh
+1170104.0,0.12400000000000001,Intermediate fresh
+1170188.0,0.12400000000000001,Intermediate fresh
+1170254.0,0.12400000000000001,Intermediate fresh
+1289848.0,0.242,Intermediate fresh
+1289915.0,0.126,Intermediate fresh
+1289981.0,0.128,Intermediate fresh
+1290049.0,0.128,Intermediate fresh
+1351019.0,0.234,Intermediate fresh
+1351085.0,0.128,Intermediate fresh
+1351152.0,0.128,Intermediate fresh
+1351224.0,0.128,Intermediate fresh
+1351305.0,0.128,Intermediate fresh
+1351376.0,0.128,Intermediate fresh
+1351442.0,0.128,Intermediate fresh
+1351513.0,0.128,Intermediate fresh
+1351579.0,0.128,Intermediate fresh
+1351643.0,0.128,Intermediate fresh
+1351710.0,0.128,Intermediate fresh
+1351782.0,0.128,Intermediate fresh
+1425735.0,0.248,Intermediate fresh
+1425801.0,0.132,Intermediate fresh
+1425871.0,0.132,Intermediate fresh
+1425941.0,0.132,Intermediate fresh
+1558407.0,0.234,Intermediate fresh
+1558473.0,0.136,Intermediate fresh
+1558544.0,0.136,Intermediate fresh
+1558613.0,0.138,Intermediate fresh
+1558686.0,0.136,Intermediate fresh
+1558750.0,0.136,Intermediate fresh
+1558820.0,0.136,Intermediate fresh
+1558889.0,0.136,Intermediate fresh
+1558955.0,0.136,Intermediate fresh
+1559021.0,0.136,Intermediate fresh
+1559095.0,0.136,Intermediate fresh
+1559168.0,0.136,Intermediate fresh
+1559234.0,0.138,Intermediate fresh
+1633549.0,0.13,Rotten
+1634284.0,0.23,Rotten
+1634363.0,0.132,Rotten
+1634431.0,0.132,Rotten
+1634503.0,0.132,Rotten
+1634579.0,0.132,Rotten
+1634648.0,0.134,Rotten
+1711664.0,0.234,Rotten
+1711730.0,0.136,Rotten
+1711796.0,0.136,Rotten
+1711861.0,0.138,Rotten
+1711939.0,0.138,Rotten
+1712004.0,0.138,Rotten
+1805962.0,0.242,Rotten
+1806027.0,0.128,Rotten
+1806093.0,0.128,Rotten
+1806158.0,0.13,Rotten
+1806235.0,0.13,Rotten

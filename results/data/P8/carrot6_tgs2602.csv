@@ -1,0 +1,53 @@
+# {"dataset": "P8", "name": "carrot6_tgs2602", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "tgs2602", "time_origin_utc": "2025-10-08T17:00:59+00:00", "source_file": "tgs2602-gas-carrot.csv", "target_may_vary": true}}
+time,tgs2602,target_label
+0.0,0.034,Fresh
+65.0,0.034,Fresh
+138.0,0.034,Fresh
+203.0,0.034,Fresh
+271.0,0.034,Fresh
+346.0,0.036000000000000004,Fresh
+68702.0,0.038,Fresh
+68767.0,0.036000000000000004,Fresh
+68835.0,0.036000000000000004,Fresh
+68901.0,0.036000000000000004,Fresh
+68969.0,0.036000000000000004,Fresh
+69034.0,0.036000000000000004,Fresh
+149634.0,0.036000000000000004,Intermediate fresh
+149707.0,0.036000000000000004,Intermediate fresh
+149772.0,0.036000000000000004,Intermediate fresh
+149848.0,0.038,Intermediate fresh
+149919.0,0.038,Intermediate fresh
+149985.0,0.038,Intermediate fresh
+150068.0,0.038,Intermediate fresh
+236348.0,0.04,Intermediate fresh
+236417.0,0.044,Intermediate fresh
+236482.0,0.046,Intermediate fresh
+236553.0,0.044,Intermediate fresh
+236629.0,0.046,Intermediate fresh
+236695.0,0.044,Intermediate fresh
+319364.0,0.038,Intermediate fresh
+319429.0,0.04,Intermediate fresh
+319501.0,0.046,Intermediate fresh
+319565.0,0.042,Intermediate fresh
+319632.0,0.042,Intermediate fresh
+319697.0,0.044,Intermediate fresh
+408588.0,0.038,Intermediate fresh
+408658.0,0.044,Intermediate fresh
+408723.0,0.044,Intermediate fresh
+408791.0,0.046,Intermediate fresh
+408859.0,0.046,Intermediate fresh
+408927.0,0.048,Intermediate fresh
+494856.0,0.042,Rotten
+494923.0,0.066,Rotten
+494993.0,0.07200000000000001,Rotten
+495073.0,0.07,Rotten
+495141.0,0.07,Rotten
+583382.0,0.056,Rotten
+583448.0,0.06,Rotten
+583513.0,0.056,Rotten
+583597.0,0.062,Rotten
+583664.0,0.062,Rotten
+583733.0,0.068,Rotten
+691171.0,0.048,Rotten
+691236.0,0.062,Rotten
+691304.0,0.064,Rotten

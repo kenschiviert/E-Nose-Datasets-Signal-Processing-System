@@ -1,0 +1,3888 @@
+{
+  "dataset": "P3",
+  "seed": 42,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "observation_times_seconds": [
+    10,
+    20,
+    30,
+    60,
+    120,
+    300
+  ],
+  "temperature_channel_excluded": true,
+  "class_counts": {
+    "Explosives": 243,
+    "No_explosives": 177
+  },
+  "preprocessing": {
+    "baseline_samples": 10,
+    "median_kernel": 5,
+    "savgol_window": 5,
+    "savgol_polyorder": 2,
+    "dynamic_compensation": "first-order x + tau dx/dt"
+  },
+  "feature_types": {
+    "time": "peak, area, max_slope, steady_state per non-temperature channel",
+    "dft": "magnitude of DFT bins selected by inner 3-fold CV"
+  },
+  "models": {
+    "knn": {
+      "candidate_k": [
+        3,
+        5,
+        7
+      ],
+      "main_k": 5
+    },
+    "lda": {
+      "solver": "lsqr",
+      "shrinkage": "auto"
+    }
+  },
+  "results": [
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.4642857142857143,
+      "std_accuracy": 0.07142857142857144,
+      "fold_accuracies": [
+        0.35714285714285715,
+        0.5,
+        0.47619047619047616,
+        0.44047619047619047,
+        0.5476190476190477
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.5666666666666667,
+      "std_accuracy": 0.021626073957839227,
+      "fold_accuracies": [
+        0.5357142857142857,
+        0.5714285714285714,
+        0.5952380952380952,
+        0.5595238095238095,
+        0.5714285714285714
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.5523809523809524,
+      "std_accuracy": 0.033248190580402216,
+      "fold_accuracies": [
+        0.5238095238095238,
+        0.6071428571428571,
+        0.5357142857142857,
+        0.5595238095238095,
+        0.5357142857142857
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.55,
+      "std_accuracy": 0.04158154570612614,
+      "fold_accuracies": [
+        0.5119047619047619,
+        0.5238095238095238,
+        0.5952380952380952,
+        0.5952380952380952,
+        0.5238095238095238
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5214285714285714,
+      "std_accuracy": 0.05008496182848244,
+      "fold_accuracies": [
+        0.4880952380952381,
+        0.5595238095238095,
+        0.4523809523809524,
+        0.5357142857142857,
+        0.5714285714285714
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.5642857142857143,
+      "std_accuracy": 0.027406820079098435,
+      "fold_accuracies": [
+        0.5714285714285714,
+        0.5357142857142857,
+        0.5357142857142857,
+        0.5833333333333334,
+        0.5952380952380952
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.48809523809523814,
+      "std_accuracy": 0.07338588098772592,
+      "fold_accuracies": [
+        0.5952380952380952,
+        0.42857142857142855,
+        0.4166666666666667,
+        0.5238095238095238,
+        0.47619047619047616
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 5,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.5214285714285714,
+      "std_accuracy": 0.044063703626956545,
+      "fold_accuracies": [
+        0.4523809523809524,
+        0.5119047619047619,
+        0.5595238095238095,
+        0.5238095238095238,
+        0.5595238095238095
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 32
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5714285714285714,
+      "std_accuracy": 0.05120431706572992,
+      "fold_accuracies": [
+        0.6547619047619048,
+        0.5357142857142857,
+        0.5238095238095238,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.5809523809523809,
+      "std_accuracy": 0.025808908796046186,
+      "fold_accuracies": [
+        0.5476190476190477,
+        0.5833333333333334,
+        0.5833333333333334,
+        0.5714285714285714,
+        0.6190476190476191
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.5761904761904763,
+      "std_accuracy": 0.04732049265321858,
+      "fold_accuracies": [
+        0.5833333333333334,
+        0.5833333333333334,
+        0.5119047619047619,
+        0.6428571428571429,
+        0.5595238095238095
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": 16
+        },
+        {
+          "k": 7,
+          "K": 16
+        },
+        {
+          "k": 3,
+          "K": 16
+        },
+        {
+          "k": 5,
+          "K": 16
+        },
+        {
+          "k": 7,
+          "K": 16
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.5547619047619048,
+      "std_accuracy": 0.027406820079098428,
+      "fold_accuracies": [
+        0.5357142857142857,
+        0.5357142857142857,
+        0.5714285714285714,
+        0.5952380952380952,
+        0.5357142857142857
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 32
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5571428571428572,
+      "std_accuracy": 0.019561519910898783,
+      "fold_accuracies": [
+        0.5357142857142857,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5357142857142857
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.5666666666666667,
+      "std_accuracy": 0.031043820977155454,
+      "fold_accuracies": [
+        0.5476190476190477,
+        0.5476190476190477,
+        0.5714285714285714,
+        0.5476190476190477,
+        0.6190476190476191
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.5238095238095237,
+      "std_accuracy": 0.035714285714285705,
+      "fold_accuracies": [
+        0.4642857142857143,
+        0.5238095238095238,
+        0.5357142857142857,
+        0.5357142857142857,
+        0.5595238095238095
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": 16
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 16
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 16
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.55,
+      "std_accuracy": 0.06265570174733699,
+      "fold_accuracies": [
+        0.5476190476190477,
+        0.4880952380952381,
+        0.5357142857142857,
+        0.5238095238095238,
+        0.6547619047619048
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 16
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5476190476190477,
+      "std_accuracy": 0.05583828285504083,
+      "fold_accuracies": [
+        0.6190476190476191,
+        0.5595238095238095,
+        0.5595238095238095,
+        0.4642857142857143,
+        0.5357142857142857
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.5809523809523809,
+      "std_accuracy": 0.038941493413800286,
+      "fold_accuracies": [
+        0.5952380952380952,
+        0.5595238095238095,
+        0.6071428571428571,
+        0.5238095238095238,
+        0.6190476190476191
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.5333333333333334,
+      "std_accuracy": 0.03802076053016982,
+      "fold_accuracies": [
+        0.5595238095238095,
+        0.5238095238095238,
+        0.5119047619047619,
+        0.5833333333333334,
+        0.4880952380952381
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": 16
+        },
+        {
+          "k": 7,
+          "K": 16
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.5571428571428572,
+      "std_accuracy": 0.029642618090449394,
+      "fold_accuracies": [
+        0.5833333333333334,
+        0.5595238095238095,
+        0.5476190476190477,
+        0.5833333333333334,
+        0.5119047619047619
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 32
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5666666666666667,
+      "std_accuracy": 0.05429406786186372,
+      "fold_accuracies": [
+        0.6190476190476191,
+        0.5833333333333334,
+        0.5357142857142857,
+        0.4880952380952381,
+        0.6071428571428571
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.569047619047619,
+      "std_accuracy": 0.029642618090449352,
+      "fold_accuracies": [
+        0.5595238095238095,
+        0.5476190476190477,
+        0.5714285714285714,
+        0.5476190476190477,
+        0.6190476190476191
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.5428571428571429,
+      "std_accuracy": 0.027406820079098428,
+      "fold_accuracies": [
+        0.5238095238095238,
+        0.5595238095238095,
+        0.5833333333333334,
+        0.5238095238095238,
+        0.5238095238095238
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.5523809523809524,
+      "std_accuracy": 0.049515796054965276,
+      "fold_accuracies": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.4642857142857143,
+        0.5833333333333334
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 32
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5738095238095238,
+      "std_accuracy": 0.025808908796046186,
+      "fold_accuracies": [
+        0.6071428571428571,
+        0.5357142857142857,
+        0.5714285714285714,
+        0.5833333333333334,
+        0.5714285714285714
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.5833333333333333,
+      "std_accuracy": 0.023809523809523822,
+      "fold_accuracies": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5952380952380952,
+        0.5595238095238095,
+        0.6190476190476191
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.5452380952380953,
+      "std_accuracy": 0.0351140028660777,
+      "fold_accuracies": [
+        0.5595238095238095,
+        0.5476190476190477,
+        0.5119047619047619,
+        0.5119047619047619,
+        0.5952380952380952
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": 16
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 5,
+          "K": 16
+        },
+        {
+          "k": 7,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.5714285714285714,
+      "std_accuracy": 0.016835875742536845,
+      "fold_accuracies": [
+        0.5595238095238095,
+        0.5595238095238095,
+        0.5595238095238095,
+        0.5833333333333334,
+        0.5952380952380952
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 32
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5976190476190476,
+      "std_accuracy": 0.051480353120094406,
+      "fold_accuracies": [
+        0.6666666666666666,
+        0.6071428571428571,
+        0.5595238095238095,
+        0.6190476190476191,
+        0.5357142857142857
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.5619047619047619,
+      "std_accuracy": 0.033034373632170495,
+      "fold_accuracies": [
+        0.5476190476190477,
+        0.5357142857142857,
+        0.5595238095238095,
+        0.5476190476190477,
+        0.6190476190476191
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.5285714285714286,
+      "std_accuracy": 0.03429728640687604,
+      "fold_accuracies": [
+        0.5833333333333334,
+        0.5238095238095238,
+        0.5,
+        0.5,
+        0.5357142857142857
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 3,
+          "K": 16
+        },
+        {
+          "k": 5,
+          "K": 16
+        },
+        {
+          "k": 5,
+          "K": 32
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 5,
+          "K": 16
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.5642857142857143,
+      "std_accuracy": 0.05229972056306856,
+      "fold_accuracies": [
+        0.6071428571428571,
+        0.4880952380952381,
+        0.5595238095238095,
+        0.5476190476190477,
+        0.6190476190476191
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5761904761904761,
+      "std_accuracy": 0.06105181621408614,
+      "fold_accuracies": [
+        0.5952380952380952,
+        0.5833333333333334,
+        0.47619047619047616,
+        0.6428571428571429,
+        0.5833333333333334
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.5714285714285714,
+      "std_accuracy": 0.03035130662852849,
+      "fold_accuracies": [
+        0.5357142857142857,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5595238095238095,
+        0.6190476190476191
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.6214285714285713,
+      "std_accuracy": 0.05609151899709402,
+      "fold_accuracies": [
+        0.6666666666666666,
+        0.6309523809523809,
+        0.6428571428571429,
+        0.6428571428571429,
+        0.5238095238095238
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 32
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.5880952380952381,
+      "std_accuracy": 0.034297286406876,
+      "fold_accuracies": [
+        0.5595238095238095,
+        0.6309523809523809,
+        0.5476190476190477,
+        0.6071428571428571,
+        0.5952380952380952
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 32
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5666666666666667,
+      "std_accuracy": 0.0274068200790984,
+      "fold_accuracies": [
+        0.6071428571428571,
+        0.5714285714285714,
+        0.5357142857142857,
+        0.5714285714285714,
+        0.5476190476190477
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.5809523809523809,
+      "std_accuracy": 0.03707717024380343,
+      "fold_accuracies": [
+        0.5595238095238095,
+        0.5476190476190477,
+        0.5833333333333334,
+        0.5714285714285714,
+        0.6428571428571429
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.5976190476190477,
+      "std_accuracy": 0.04325214791567842,
+      "fold_accuracies": [
+        0.5833333333333334,
+        0.5952380952380952,
+        0.6666666666666666,
+        0.5476190476190477,
+        0.5952380952380952
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 16
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 7,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.5904761904761905,
+      "std_accuracy": 0.028670463282838787,
+      "fold_accuracies": [
+        0.6309523809523809,
+        0.5595238095238095,
+        0.5714285714285714,
+        0.6071428571428571,
+        0.5833333333333334
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 8
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 16
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.6071428571428572,
+      "std_accuracy": 0.03035130662852847,
+      "fold_accuracies": [
+        0.6190476190476191,
+        0.6547619047619048,
+        0.5833333333333334,
+        0.5952380952380952,
+        0.5833333333333334
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 7,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.6,
+      "std_accuracy": 0.019920476822239915,
+      "fold_accuracies": [
+        0.5952380952380952,
+        0.5952380952380952,
+        0.5714285714285714,
+        0.6190476190476191,
+        0.6190476190476191
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.6761904761904762,
+      "std_accuracy": 0.03610893068595978,
+      "fold_accuracies": [
+        0.6785714285714286,
+        0.7380952380952381,
+        0.6547619047619048,
+        0.6547619047619048,
+        0.6547619047619048
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 3,
+          "K": 32
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 16
+        },
+        {
+          "k": 3,
+          "K": 16
+        },
+        {
+          "k": 3,
+          "K": 16
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.6785714285714286,
+      "std_accuracy": 0.02791914142752041,
+      "fold_accuracies": [
+        0.6904761904761905,
+        0.7023809523809523,
+        0.6309523809523809,
+        0.6785714285714286,
+        0.6904761904761905
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 32
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 32
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "mean_accuracy": 0.5714285714285714,
+      "std_accuracy": 0.06070261325705697,
+      "fold_accuracies": [
+        0.6547619047619048,
+        0.5952380952380952,
+        0.4880952380952381,
+        0.5595238095238095,
+        0.5595238095238095
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 3,
+          "K": null
+        },
+        {
+          "k": 5,
+          "K": null
+        },
+        {
+          "k": 7,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "mean_accuracy": 0.6119047619047618,
+      "std_accuracy": 0.03820668222828861,
+      "fold_accuracies": [
+        0.5595238095238095,
+        0.5952380952380952,
+        0.6071428571428571,
+        0.6428571428571429,
+        0.6547619047619048
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        },
+        {
+          "k": null,
+          "K": null
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "mean_accuracy": 0.65,
+      "std_accuracy": 0.042591770999996004,
+      "fold_accuracies": [
+        0.6071428571428571,
+        0.7142857142857143,
+        0.6190476190476191,
+        0.6428571428571429,
+        0.6666666666666666
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 8
+        },
+        {
+          "k": 3,
+          "K": 16
+        },
+        {
+          "k": 3,
+          "K": 16
+        },
+        {
+          "k": 3,
+          "K": 16
+        }
+      ]
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "mean_accuracy": 0.657142857142857,
+      "std_accuracy": 0.028422229491222164,
+      "fold_accuracies": [
+        0.6428571428571429,
+        0.6309523809523809,
+        0.6428571428571429,
+        0.7023809523809523,
+        0.6666666666666666
+      ],
+      "majority_mean_accuracy": 0.5785714285714286,
+      "majority_std_accuracy": 0.006520506636966301,
+      "selected_params_folds": [
+        {
+          "k": null,
+          "K": 32
+        },
+        {
+          "k": null,
+          "K": 16
+        },
+        {
+          "k": null,
+          "K": 32
+        },
+        {
+          "k": null,
+          "K": 32
+        },
+        {
+          "k": null,
+          "K": 32
+        }
+      ]
+    }
+  ],
+  "confusion_matrices": [
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 130
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 113
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 112
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 65
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 203
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 40
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 142
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 35
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 153
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 90
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 98
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 79
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 199
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 44
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 145
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 32
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 154
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 89
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 112
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 65
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 218
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 25
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 158
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 19
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 145
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 98
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 117
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 60
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 193
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 50
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 151
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 10,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 26
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 162
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 81
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 99
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 78
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 206
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 37
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 139
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 38
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 167
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 76
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 102
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 75
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 190
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 53
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 134
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 43
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 148
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 95
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 91
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 86
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 204
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 39
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 143
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 34
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 146
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 97
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 103
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 74
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 191
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 52
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 137
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 20,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 40
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 166
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 77
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 113
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 64
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 204
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 39
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 137
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 40
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 158
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 85
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 111
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 66
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 190
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 53
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 133
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 44
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 175
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 68
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 114
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 63
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 199
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 44
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 137
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 40
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 151
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 92
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 100
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 77
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 188
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 55
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 133
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 30,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 44
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 174
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 69
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 110
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 67
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 202
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 41
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 134
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 43
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 165
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 78
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 113
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 64
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 194
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 49
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 131
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 46
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 170
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 73
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 96
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 81
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 194
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 49
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 135
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 42
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 142
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 101
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 97
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 80
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 180
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 63
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 120
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 60,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 57
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 160
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 83
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 95
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 82
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 195
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 48
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 132
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 45
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 173
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 70
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 89
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 88
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 180
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 63
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 110
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 67
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 162
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 81
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 101
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 76
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 194
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 49
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 127
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 50
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 164
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 79
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 90
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 87
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 187
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 56
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 116
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 120,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 61
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 170
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 73
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 92
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 85
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 199
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 44
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 124
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 53
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 176
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 67
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 69
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 108
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 201
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 42
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 93
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": false,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 84
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 164
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 79
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 101
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 76
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 202
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 41
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 122
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "time",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 55
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 171
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 72
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 75
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "knn",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 102
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "Explosives",
+      "count": 194
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "Explosives",
+      "predicted_label": "No_explosives",
+      "count": 49
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "Explosives",
+      "count": 95
+    },
+    {
+      "dataset": "P3",
+      "T_seconds": 300,
+      "dynamic_compensation": true,
+      "feature_type": "dft",
+      "model": "lda",
+      "true_label": "No_explosives",
+      "predicted_label": "No_explosives",
+      "count": 82
+    }
+  ]
+}

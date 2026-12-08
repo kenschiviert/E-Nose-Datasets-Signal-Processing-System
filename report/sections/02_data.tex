@@ -1,0 +1,13 @@
+\section{Dataset dan Analisis Awal}
+P3 memuat \NumExplosives{} rekaman berlabel Explosives dan \NumNoExplosives{} rekaman berlabel No\_explosives. Setiap rekaman memiliki 300 sampel pada laju 1 sampel per detik, sehingga panjang rekaman adalah 300 s. Kanal yang digunakan untuk klasifikasi adalah MOX1 sampai MOX6; temperatur dipertahankan dalam data mentah tetapi tidak dipakai sebagai fitur utama.
+
+Pemeriksaan data memastikan jumlah rekaman dan label cocok dengan sumber loader. Tidak ada nilai NaN pada sinyal P3. Dua file juga diekspor sebagai unified CSV dengan metadata dataset, nama rekaman, label, unit sumbu, laju sampel, dan nama kanal.
+
+Gambar\ref{fig:raw} memperlihatkan respons mentah satu rekaman per kelas pada MOX1. Bentuk respons dan skala berbeda antarrekaman, sehingga baseline dan scaling diperlakukan sebagai bagian preprocessing.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.82\linewidth]{../results/figures/01_raw_p3_mox1.pdf}
+\caption{Respons mentah P3 pada MOX1 untuk satu rekaman Explosives dan satu rekaman No\_explosives.}
+\label{fig:raw}
+\end{figure}

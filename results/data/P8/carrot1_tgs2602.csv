@@ -1,0 +1,68 @@
+# {"dataset": "P8", "name": "carrot1_tgs2602", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "tgs2602", "time_origin_utc": "2025-10-08T16:02:16+00:00", "source_file": "tgs2602-gas-carrot.csv", "target_may_vary": true}}
+time,tgs2602,target_label
+0.0,0.036000000000000004,Fresh
+75.0,0.034,Fresh
+146.0,0.034,Fresh
+211.0,0.036000000000000004,Fresh
+284.0,0.034,Fresh
+348.0,0.036000000000000004,Fresh
+69759.0,0.038,Fresh
+69824.0,0.036000000000000004,Fresh
+69893.0,0.038,Fresh
+69970.0,0.036000000000000004,Fresh
+70035.0,0.036000000000000004,Fresh
+70105.0,0.036000000000000004,Fresh
+70175.0,0.036000000000000004,Fresh
+70246.0,0.038,Fresh
+149442.0,0.036000000000000004,Intermediate fresh
+149506.0,0.038,Intermediate fresh
+149575.0,0.036000000000000004,Intermediate fresh
+149640.0,0.036000000000000004,Intermediate fresh
+150042.0,0.036000000000000004,Intermediate fresh
+150117.0,0.036000000000000004,Intermediate fresh
+150182.0,0.036000000000000004,Intermediate fresh
+150247.0,0.036000000000000004,Intermediate fresh
+150318.0,0.036000000000000004,Intermediate fresh
+150394.0,0.036000000000000004,Intermediate fresh
+235200.0,0.036000000000000004,Intermediate fresh
+235265.0,0.036000000000000004,Intermediate fresh
+235332.0,0.038,Intermediate fresh
+235396.0,0.038,Intermediate fresh
+235473.0,0.038,Intermediate fresh
+235541.0,0.038,Intermediate fresh
+318148.0,0.038,Intermediate fresh
+318213.0,0.04,Intermediate fresh
+318281.0,0.044,Intermediate fresh
+318345.0,0.042,Intermediate fresh
+318416.0,0.044,Intermediate fresh
+318480.0,0.044,Intermediate fresh
+406274.0,0.046,Intermediate fresh
+406339.0,0.05,Intermediate fresh
+406409.0,0.052000000000000005,Intermediate fresh
+406473.0,0.05,Intermediate fresh
+406541.0,0.05,Intermediate fresh
+406605.0,0.052000000000000005,Intermediate fresh
+406748.0,0.048,Intermediate fresh
+493065.0,0.042,Rotten
+493133.0,0.052000000000000005,Rotten
+493198.0,0.07,Rotten
+493269.0,0.09,Rotten
+493335.0,0.068,Rotten
+493400.0,0.076,Rotten
+578704.0,0.046,Rotten
+578772.0,0.066,Rotten
+578837.0,0.058,Rotten
+578902.0,0.062,Rotten
+578973.0,0.068,Rotten
+579042.0,0.066,Rotten
+579118.0,0.064,Rotten
+682931.0,0.09,Rotten
+682996.0,0.066,Rotten
+683063.0,0.078,Rotten
+683130.0,0.084,Rotten
+683198.0,0.08,Rotten
+683265.0,0.09,Rotten
+683342.0,0.078,Rotten
+683407.0,0.082,Rotten
+683474.0,0.09,Rotten
+683541.0,0.08,Rotten

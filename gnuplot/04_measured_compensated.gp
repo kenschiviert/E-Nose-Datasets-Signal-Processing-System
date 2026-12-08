@@ -1,0 +1,10 @@
+load 'gnuplot/style.gp'
+set title 'MOX4 terukur vs kompensasi dinamis'
+set xlabel 'Waktu (s)'
+set ylabel 'Amplitude ter-baseline (unit sensor)'
+set output 'results/figures/04_measured_compensated.png'
+set terminal pngcairo size 1200,800 enhanced font 'Helvetica,11'
+plot 'results/data/P3/measured_vs_compensated.csv' using 1:2 with lines lw 1.5 title 'Terukur', '' using 1:3 with lines lw 1.5 title 'x + tau dx/dt'
+set output 'results/figures/04_measured_compensated.pdf'
+set terminal pdfcairo size 10cm,7cm enhanced font 'Helvetica,11'
+replot

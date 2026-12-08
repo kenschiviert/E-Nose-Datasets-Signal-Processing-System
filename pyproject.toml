@@ -1,0 +1,18 @@
+[build-system]
+requires = ["maturin>=1.16,<2"]
+build-backend = "maturin"
+
+[project]
+name = "enose-dsp-rust"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[tool.maturin]
+manifest-path = "rust/enose-dsp/Cargo.toml"
+module-name = "enose_dsp_rust"
+features = ["extension-module"]
+python-source = "python"
+
+[tool.pytest.ini_options]
+pythonpath = ["python"]
+testpaths = ["python/tests"]

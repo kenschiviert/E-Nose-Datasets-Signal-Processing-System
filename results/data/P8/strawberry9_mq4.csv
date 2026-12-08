@@ -1,0 +1,15 @@
+# {"dataset": "P8", "name": "strawberry9_mq4", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "mq4", "time_origin_utc": "2025-09-30T13:09:52+00:00", "source_file": "mq4-gas-strawberry.csv", "target_may_vary": true}}
+time,mq4,target_label
+0.0,0.034,Ripe
+65.0,0.14400000000000002,Ripe
+129.0,0.14400000000000002,Ripe
+194.0,0.14400000000000002,Ripe
+258.0,0.14400000000000002,Ripe
+323.0,0.14400000000000002,Ripe
+391.0,0.14400000000000002,Ripe
+93672.0,0.038,Rotten
+93737.0,0.14,Rotten
+93802.0,0.14200000000000002,Rotten
+93866.0,0.14200000000000002,Rotten
+93931.0,0.14200000000000002,Rotten
+93996.0,0.14200000000000002,Rotten

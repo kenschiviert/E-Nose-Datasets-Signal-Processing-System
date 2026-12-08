@@ -1,0 +1,40 @@
+﻿\section{Metode Pengolahan Sinyal}
+\subsection{Convolution dan baseline}
+Baseline dihitung dari 10 sampel awal. Median filter berukuran 5 sampel digunakan untuk impuls lokal, sedangkan Savitzky-Golay memakai jendela 5 dan polinom berorde 2. Implementasi convolution juga tersedia untuk moving average dan Gaussian kernel.
+
+\subsection{Filter frekuensi}
+Butterworth orde 4 dengan $f_c=0.03$ Hz diterapkan secara kausal dengan $lfilter$ dan offline dengan $filtfilt$. Perbandingan ditunjukkan pada Gambar\ref{fig:filter}. Respon magnitudo dan delay digunakan untuk mendeskripsikan perilaku FIR Hamming Gambar\ref{fig:response}. FIR berukuran 31 koefisien mempunyai delay linear setengah dari panjang pusat, yaitu 15 sampel, atau 15 s pada $f_s=1$ Hz.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.82\linewidth]{../results/figures/02_filter_comparison.pdf}
+\caption{Perbandingan pengukuran, baseline, median, Savitzky-Golay, dan Butterworth zero-phase untuk P3 sample\_001 MOX1.}
+\label{fig:filter}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.82\linewidth]{../results/figures/03_filter_response.pdf}
+\caption{Magnitudo filter FIR Hamming.}
+\label{fig:response}
+\end{figure}
+
+\subsection{Spektrum dan kompensasi}
+FFT, Welch PSD, dan STFT memakai implementasi NumPy/SciPy. Welch pada rekaman MOX1 memakai segmen 64 sampel; STFT memakai segmen 64 sampel dan overlap 32 sampel. Kompensasi dinamis adalah $\hat{x}=x+\tau dx/dt$, dengan $\tau$ dihitung pada fold training ketika evaluasi, bukan dari rekaman uji.
+
+Gambar\ref{fig:psd} dan Gambar\ref{fig:stft} menyajikan distribusi frekuensi sebelum dan sesudah filtering.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.82\linewidth]{../results/figures/05_welch_psd.pdf}
+\caption{Welch PSD P3 sample\_001 MOX1 sebelum dan sesudah filtering.}
+\label{fig:psd}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.82\linewidth]{../results/figures/06_stft.pdf}
+\caption{STFT P3 sample\_001 MOX1. Segmen 64 sampel dan overlap 32 sampel.}
+\label{fig:stft}
+\end{figure}
+

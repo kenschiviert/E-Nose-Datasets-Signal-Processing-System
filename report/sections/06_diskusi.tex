@@ -1,0 +1,6 @@
+\section{Pembahasan dan Limitasi}
+Hasil P3 tidak menunjukkan klasifikasi yang sempurna; akurasinya perlu dibaca bersama baseline mayoritas dan simpangan antar fold. Pengujian bukan sekadar satu split hold-out, tetapi outer CV yang menghasilkan standard deviation. Pemilihan T dilakukan sebagai grid yang ditetapkan sebelumnya, sedangkan pemilihan $K$, $k$, dan kompensasi dilakukan dalam prosedur nested validation.
+
+Limitasi utama meliputi ketidaktersediaannya metadata experimental unit untuk group-fold, potensi pengaruh sesi dari sensor atau temperatur, dan interpretasi delay pada respons flat-topped yang dapat tidak stabil dari argmax. Untuk analisis delay yang lebih kokoh diperlukan cross-correlation atau 50\% rise time.
+
+Preprocessing zero-phase adalah offline dan tidak boleh diberlakukan sebagai real-time satu-sampel-satu-sampel. Tau diestimasi dari training fold untuk validasi klasifikasi. Gambar pendamping kompensasi merupakan hasil eksploratori MOX4 dan tidak boleh ditafsirkan sebagai estimator validasi yang independen.

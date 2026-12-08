@@ -1,0 +1,48 @@
+# {"dataset": "P8", "name": "cucumber3_mq4", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "mq4", "time_origin_utc": "2025-11-08T17:31:59+00:00", "source_file": "mq4-gas-cucumber.csv", "target_may_vary": true}}
+time,mq4,target_label
+0.0,0.228,Fresh
+68.0,0.13,Fresh
+136.0,0.13,Fresh
+211.0,0.13,Fresh
+289.0,0.13,Fresh
+359.0,0.13,Fresh
+432.0,0.13,Fresh
+88270.0,0.026000000000000002,Fresh
+88417.0,0.13,Fresh
+88505.0,0.13,Fresh
+169509.0,0.026000000000000002,Fresh
+169586.0,0.126,Fresh
+169654.0,0.126,Fresh
+169729.0,0.128,Fresh
+169807.0,0.128,Fresh
+169874.0,0.128,Fresh
+239555.0,0.026000000000000002,Intermediate fresh
+239620.0,0.12200000000000001,Intermediate fresh
+239690.0,0.12200000000000001,Intermediate fresh
+239756.0,0.12200000000000001,Intermediate fresh
+239830.0,0.12200000000000001,Intermediate fresh
+239897.0,0.12200000000000001,Intermediate fresh
+239963.0,0.12200000000000001,Intermediate fresh
+240031.0,0.12200000000000001,Intermediate fresh
+240097.0,0.12200000000000001,Intermediate fresh
+348645.0,0.026000000000000002,Intermediate fresh
+348715.0,0.128,Intermediate fresh
+348781.0,0.128,Intermediate fresh
+348848.0,0.128,Intermediate fresh
+348917.0,0.128,Intermediate fresh
+432629.0,0.236,Intermediate fresh
+432694.0,0.12400000000000001,Intermediate fresh
+432761.0,0.12400000000000001,Intermediate fresh
+432826.0,0.12400000000000001,Intermediate fresh
+432896.0,0.126,Intermediate fresh
+432964.0,0.12400000000000001,Intermediate fresh
+433031.0,0.126,Intermediate fresh
+433109.0,0.12400000000000001,Intermediate fresh
+433173.0,0.126,Intermediate fresh
+433242.0,0.126,Intermediate fresh
+433311.0,0.128,Intermediate fresh
+433377.0,0.13,Intermediate fresh
+574153.0,0.026000000000000002,Rotten
+574220.0,0.12200000000000001,Rotten
+574287.0,0.12200000000000001,Rotten
+574354.0,0.12200000000000001,Rotten

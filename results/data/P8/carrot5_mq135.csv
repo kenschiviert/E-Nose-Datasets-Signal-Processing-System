@@ -1,0 +1,66 @@
+# {"dataset": "P8", "name": "carrot5_mq135", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "mq135", "time_origin_utc": "2025-10-08T16:51:53+00:00", "source_file": "mq135-gas-carrot.csv", "target_may_vary": true}}
+time,mq135,target_label
+0.0,0.18,Fresh
+68.0,0.182,Fresh
+137.0,0.18,Fresh
+204.0,0.18,Fresh
+270.0,0.182,Fresh
+353.0,0.184,Fresh
+68688.0,0.17,Fresh
+68754.0,0.17200000000000001,Fresh
+68821.0,0.17400000000000002,Fresh
+68893.0,0.176,Fresh
+68961.0,0.17400000000000002,Fresh
+69031.0,0.176,Fresh
+69109.0,0.176,Fresh
+69175.0,0.176,Fresh
+149761.0,0.17200000000000001,Intermediate fresh
+149827.0,0.17200000000000001,Intermediate fresh
+149894.0,0.17200000000000001,Intermediate fresh
+149964.0,0.17,Intermediate fresh
+150032.0,0.17200000000000001,Intermediate fresh
+150098.0,0.17,Intermediate fresh
+235747.0,0.162,Intermediate fresh
+235817.0,0.164,Intermediate fresh
+235885.0,0.164,Intermediate fresh
+235953.0,0.166,Intermediate fresh
+236020.0,0.164,Intermediate fresh
+236087.0,0.164,Intermediate fresh
+236159.0,0.164,Intermediate fresh
+236225.0,0.164,Intermediate fresh
+236299.0,0.166,Intermediate fresh
+236366.0,0.166,Intermediate fresh
+236434.0,0.164,Intermediate fresh
+236514.0,0.168,Intermediate fresh
+319153.0,0.17400000000000002,Intermediate fresh
+319227.0,0.178,Intermediate fresh
+319308.0,0.184,Intermediate fresh
+319401.0,0.184,Intermediate fresh
+319472.0,0.184,Intermediate fresh
+407753.0,0.186,Intermediate fresh
+407820.0,0.196,Intermediate fresh
+407885.0,0.202,Intermediate fresh
+407951.0,0.20600000000000002,Intermediate fresh
+408030.0,0.212,Intermediate fresh
+408097.0,0.21,Intermediate fresh
+408168.0,0.214,Intermediate fresh
+408235.0,0.216,Intermediate fresh
+408299.0,0.216,Intermediate fresh
+408369.0,0.216,Intermediate fresh
+408437.0,0.218,Intermediate fresh
+494372.0,0.18,Rotten
+494448.0,0.234,Rotten
+494527.0,0.268,Rotten
+494616.0,0.292,Rotten
+494689.0,0.31,Rotten
+582206.0,0.18,Rotten
+582270.0,0.23800000000000002,Rotten
+582338.0,0.28600000000000003,Rotten
+582404.0,0.31,Rotten
+582469.0,0.314,Rotten
+582539.0,0.35000000000000003,Rotten
+582614.0,0.34800000000000003,Rotten
+689988.0,0.486,Rotten
+690055.0,0.512,Rotten
+690133.0,0.52,Rotten
+690211.0,0.512,Rotten

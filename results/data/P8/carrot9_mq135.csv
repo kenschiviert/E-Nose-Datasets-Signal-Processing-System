@@ -1,0 +1,61 @@
+# {"dataset": "P8", "name": "carrot9_mq135", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "mq135", "time_origin_utc": "2025-10-08T17:22:04+00:00", "source_file": "mq135-gas-carrot.csv", "target_may_vary": true}}
+time,mq135,target_label
+0.0,0.194,Fresh
+69.0,0.194,Fresh
+137.0,0.194,Fresh
+207.0,0.194,Fresh
+275.0,0.194,Fresh
+342.0,0.194,Fresh
+68799.0,0.176,Fresh
+68864.0,0.176,Fresh
+68935.0,0.176,Fresh
+69000.0,0.176,Fresh
+69067.0,0.176,Fresh
+69133.0,0.176,Fresh
+69207.0,0.176,Fresh
+69273.0,0.17400000000000002,Fresh
+69340.0,0.176,Fresh
+150409.0,0.19,Intermediate fresh
+150474.0,0.19,Intermediate fresh
+150541.0,0.19,Intermediate fresh
+150606.0,0.19,Intermediate fresh
+150676.0,0.19,Intermediate fresh
+150747.0,0.188,Intermediate fresh
+246674.0,0.186,Intermediate fresh
+246739.0,0.202,Intermediate fresh
+246804.0,0.212,Intermediate fresh
+246874.0,0.214,Intermediate fresh
+246947.0,0.21,Intermediate fresh
+247035.0,0.22,Intermediate fresh
+321410.0,0.192,Intermediate fresh
+321482.0,0.20800000000000002,Intermediate fresh
+321546.0,0.218,Intermediate fresh
+321615.0,0.228,Intermediate fresh
+321683.0,0.228,Intermediate fresh
+321750.0,0.23,Intermediate fresh
+410321.0,0.178,Intermediate fresh
+410390.0,0.228,Intermediate fresh
+410454.0,0.248,Intermediate fresh
+410520.0,0.264,Intermediate fresh
+410585.0,0.272,Intermediate fresh
+410657.0,0.28400000000000003,Intermediate fresh
+497121.0,0.20600000000000002,Rotten
+497186.0,0.28400000000000003,Rotten
+497252.0,0.326,Rotten
+497318.0,0.354,Rotten
+497385.0,0.37,Rotten
+497460.0,0.39,Rotten
+587590.0,0.232,Rotten
+587656.0,0.334,Rotten
+587666.0,0.352,Rotten
+587734.0,0.41000000000000003,Rotten
+587802.0,0.434,Rotten
+587871.0,0.462,Rotten
+587938.0,0.516,Rotten
+588004.0,0.49,Rotten
+588077.0,0.538,Rotten
+588146.0,0.552,Rotten
+588213.0,0.522,Rotten
+692705.0,0.274,Rotten
+692772.0,0.438,Rotten
+692839.0,0.5640000000000001,Rotten

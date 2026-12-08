@@ -1,0 +1,34 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[indonesian]{babel}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{hyperref}
+\usepackage{microtype}
+\input{numbers.tex}
+
+\title{Pengolahan Sinyal dan Klasifikasi P3 Mixed Explosives}
+\author{Kenya Yuriska Haryono Putri {2042251077}}
+\date{8 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Laporan ini mengevaluasi kemampuan keputusan dini antara rekaman explosives dan no-explosives pada dataset P3. Evaluasi memakai 420 rekaman berlabel, stratified 5-fold outer validation, scaling and model selection inside training folds, serta 3-fold inner validation. Seluruh nilai hasil berasal dari eksekusi kode dan metrics.json.
+\end{abstract}
+\tableofcontents
+\newpage
+
+\input{sections/01_pendahuluan.tex}
+\input{sections/02_data.tex}
+\input{sections/03_metode.tex}
+\input{sections/04_validasi.tex}
+\input{sections/05_hasil.tex}
+\input{sections/06_diskusi.tex}
+\input{sections/07_penutup.tex}
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

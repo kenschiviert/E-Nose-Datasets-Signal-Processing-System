@@ -1,0 +1,14 @@
+# {"dataset": "P8", "name": "strawberry3_tgs2602", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "tgs2602", "time_origin_utc": "2025-09-30T11:35:38+00:00", "source_file": "tgs2602-gas-strawberry.csv", "target_may_vary": true}}
+time,tgs2602,target_label
+0.0,0.036000000000000004,Ripe
+64.0,0.034,Ripe
+129.0,0.034,Ripe
+193.0,0.034,Ripe
+258.0,0.034,Ripe
+323.0,0.034,Ripe
+96782.0,0.042,Rotten
+96848.0,0.042,Rotten
+96913.0,0.042,Rotten
+96978.0,0.04,Rotten
+97042.0,0.04,Rotten
+97108.0,0.04,Rotten

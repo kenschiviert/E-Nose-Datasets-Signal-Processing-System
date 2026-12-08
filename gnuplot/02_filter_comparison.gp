@@ -1,0 +1,10 @@
+load 'gnuplot/style.gp'
+set title 'Perbandingan baseline dan filter - P3 sample_001 MOX1'
+set xlabel 'Waktu (s)'
+set ylabel 'Amplitude (unit sensor)'
+set output 'results/figures/02_filter_comparison.png'
+set terminal pngcairo size 1200,800 enhanced font 'Helvetica,11'
+plot 'results/data/P3/filter_comparison.csv' using 1:2 with lines lw 1 title 'Terukur', '' using 1:3 with lines lw 1 title 'Baseline', '' using 1:4 with lines lw 1.5 title 'Median k=5', '' using 1:5 with lines lw 1.5 title 'Savitzky-Golay', '' using 1:7 with lines lw 1.5 title 'Butterworth zero-phase'
+set output 'results/figures/02_filter_comparison.pdf'
+set terminal pdfcairo size 10cm,7cm enhanced font 'Helvetica,11'
+replot

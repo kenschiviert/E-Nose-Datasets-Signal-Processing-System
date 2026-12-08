@@ -1,0 +1,10 @@
+load 'gnuplot/style.gp'
+set title 'Respons mentah P3 - MOX1'
+set xlabel 'Waktu (s)'
+set ylabel 'Sinyal MOX1 (unit sensor)'
+set output 'results/figures/01_raw_p3_mox1.png'
+set terminal pngcairo size 1200,800 enhanced font 'Helvetica,11'
+plot 'results/data/P3/raw_responses.csv' using 1:2 with lines lw 1.5 title 'Explosives', '' using 1:3 with lines lw 1.5 title 'No_explosives'
+set output 'results/figures/01_raw_p3_mox1.pdf'
+set terminal pdfcairo size 10cm,7cm enhanced font 'Helvetica,11'
+replot

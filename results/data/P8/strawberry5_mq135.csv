@@ -1,0 +1,14 @@
+# {"dataset": "P8", "name": "strawberry5_mq135", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "mq135", "time_origin_utc": "2025-09-30T12:07:31+00:00", "source_file": "mq135-gas-strawberry.csv", "target_may_vary": true}}
+time,mq135,target_label
+0.0,0.17,Ripe
+67.0,0.17200000000000001,Ripe
+131.0,0.17400000000000002,Ripe
+197.0,0.176,Ripe
+262.0,0.17400000000000002,Ripe
+328.0,0.17400000000000002,Ripe
+95739.0,0.194,Rotten
+95804.0,0.192,Rotten
+95869.0,0.19,Rotten
+95933.0,0.188,Rotten
+95998.0,0.188,Rotten
+96069.0,0.186,Rotten

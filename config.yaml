@@ -1,0 +1,18 @@
+active_project: P3
+seed: 42
+sampling_rate_hz: 1.0
+baseline_samples: 10
+median_kernel: 5
+savgol_window: 5
+savgol_polyorder: 2
+butterworth_order: 4
+butterworth_cutoff_hz: 0.03
+observation_times_seconds: [10, 20, 30, 60, 120, 300]
+outer_folds: 5
+inner_folds: 3
+knn_k_candidates: [3, 5, 7]
+dft_k_candidates: [8, 16, 32]
+temperature_channel_excluded: true
+tools:
+  gnuplot: C:/Program Files/gnuplot/bin/gnuplot.exe
+  pdflatex: C:/Users/betha/AppData/Local/Programs/MiKTeX/miktex/bin/x64/pdflatex.exe

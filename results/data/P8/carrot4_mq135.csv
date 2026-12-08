@@ -1,0 +1,61 @@
+# {"dataset": "P8", "name": "carrot4_mq135", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "mq135", "time_origin_utc": "2025-10-08T16:41:32+00:00", "source_file": "mq135-gas-carrot.csv", "target_may_vary": true}}
+time,mq135,target_label
+0.0,0.184,Fresh
+74.0,0.184,Fresh
+144.0,0.184,Fresh
+220.0,0.186,Fresh
+288.0,0.186,Fresh
+358.0,0.186,Fresh
+68899.0,0.17200000000000001,Fresh
+68966.0,0.17,Fresh
+69036.0,0.17200000000000001,Fresh
+69102.0,0.17200000000000001,Fresh
+69169.0,0.17,Fresh
+69236.0,0.17,Fresh
+149956.0,0.17,Intermediate fresh
+150023.0,0.17200000000000001,Intermediate fresh
+150090.0,0.17400000000000002,Intermediate fresh
+150156.0,0.17400000000000002,Intermediate fresh
+150224.0,0.17400000000000002,Intermediate fresh
+150294.0,0.17400000000000002,Intermediate fresh
+235474.0,0.166,Intermediate fresh
+235540.0,0.17200000000000001,Intermediate fresh
+235605.0,0.176,Intermediate fresh
+235672.0,0.178,Intermediate fresh
+235738.0,0.18,Intermediate fresh
+235803.0,0.18,Intermediate fresh
+235882.0,0.182,Intermediate fresh
+318904.0,0.186,Intermediate fresh
+318979.0,0.202,Intermediate fresh
+319057.0,0.22,Intermediate fresh
+319127.0,0.214,Intermediate fresh
+319193.0,0.224,Intermediate fresh
+407270.0,0.192,Intermediate fresh
+407335.0,0.246,Intermediate fresh
+407401.0,0.256,Intermediate fresh
+407466.0,0.268,Intermediate fresh
+407533.0,0.266,Intermediate fresh
+407600.0,0.292,Intermediate fresh
+407673.0,0.31,Intermediate fresh
+407744.0,0.308,Intermediate fresh
+407809.0,0.292,Intermediate fresh
+494081.0,0.19,Rotten
+494158.0,0.302,Rotten
+494240.0,0.38,Rotten
+494332.0,0.41600000000000004,Rotten
+494414.0,0.454,Rotten
+581247.0,0.224,Rotten
+581314.0,0.332,Rotten
+581380.0,0.404,Rotten
+581447.0,0.452,Rotten
+581512.0,0.48,Rotten
+581577.0,0.502,Rotten
+687625.0,0.278,Rotten
+687696.0,0.464,Rotten
+687763.0,0.562,Rotten
+687829.0,0.532,Rotten
+687895.0,0.586,Rotten
+687964.0,0.628,Rotten
+688127.0,0.678,Rotten
+688208.0,0.67,Rotten
+688279.0,0.758,Rotten

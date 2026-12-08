@@ -1,0 +1,150 @@
+# {"dataset": "P8", "name": "potato1_mq4", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "mq4", "time_origin_utc": "2025-10-18T14:55:27+00:00", "source_file": "mq4-gas-potato.csv", "target_may_vary": true}}
+time,mq4,target_label
+0.0,0.22,Fresh
+71.0,0.136,Fresh
+152.0,0.136,Fresh
+226.0,0.136,Fresh
+52777.0,0.036000000000000004,Fresh
+52845.0,0.134,Fresh
+52913.0,0.134,Fresh
+52978.0,0.134,Fresh
+163446.0,0.036000000000000004,Fresh
+163510.0,0.134,Fresh
+163580.0,0.134,Fresh
+163648.0,0.134,Fresh
+163718.0,0.134,Fresh
+245854.0,0.036000000000000004,Fresh
+245924.0,0.134,Fresh
+245991.0,0.136,Fresh
+246058.0,0.134,Fresh
+246133.0,0.134,Fresh
+340644.0,0.036000000000000004,Fresh
+340720.0,0.138,Fresh
+340784.0,0.138,Fresh
+340850.0,0.138,Fresh
+439240.0,0.212,Fresh
+439315.0,0.136,Fresh
+439383.0,0.136,Fresh
+530475.0,0.13,Fresh
+530539.0,0.136,Fresh
+530603.0,0.136,Fresh
+530667.0,0.136,Fresh
+530731.0,0.136,Fresh
+530799.0,0.134,Fresh
+611470.0,0.136,Fresh
+611534.0,0.138,Fresh
+611598.0,0.138,Fresh
+611662.0,0.138,Fresh
+611727.0,0.138,Fresh
+611795.0,0.138,Fresh
+611860.0,0.138,Fresh
+611924.0,0.138,Fresh
+696107.0,0.04,Fresh
+696172.0,0.136,Fresh
+696236.0,0.136,Fresh
+696300.0,0.136,Fresh
+696364.0,0.136,Fresh
+696431.0,0.136,Fresh
+783156.0,0.214,Fresh
+783220.0,0.132,Fresh
+783284.0,0.134,Fresh
+783348.0,0.138,Fresh
+828600.0,0.2,Intermediate fresh
+828672.0,0.134,Intermediate fresh
+828741.0,0.132,Intermediate fresh
+829555.0,0.134,Intermediate fresh
+829620.0,0.136,Intermediate fresh
+829687.0,0.132,Intermediate fresh
+829755.0,0.132,Intermediate fresh
+829832.0,0.134,Intermediate fresh
+940356.0,0.13599999999999998,Intermediate fresh
+940423.0,0.13799999999999998,Intermediate fresh
+940488.0,0.13799999999999998,Intermediate fresh
+940555.0,0.13799999999999998,Intermediate fresh
+940626.0,0.13799999999999998,Intermediate fresh
+940692.0,0.13799999999999998,Intermediate fresh
+1003342.0,0.026000000000000002,Intermediate fresh
+1003408.0,0.13,Intermediate fresh
+1003477.0,0.128,Intermediate fresh
+1003543.0,0.13,Intermediate fresh
+1180128.0,0.026000000000000002,Intermediate fresh
+1180198.0,0.128,Intermediate fresh
+1180270.0,0.128,Intermediate fresh
+1180337.0,0.128,Intermediate fresh
+1180411.0,0.128,Intermediate fresh
+1298201.0,0.036000000000000004,Intermediate fresh
+1298269.0,0.13,Intermediate fresh
+1298338.0,0.13,Intermediate fresh
+1298409.0,0.128,Intermediate fresh
+1358074.0,0.128,Intermediate fresh
+1358144.0,0.13,Intermediate fresh
+1358211.0,0.128,Intermediate fresh
+1358286.0,0.128,Intermediate fresh
+1358359.0,0.13,Intermediate fresh
+1358426.0,0.13,Intermediate fresh
+1432239.0,0.036000000000000004,Intermediate fresh
+1432305.0,0.132,Intermediate fresh
+1432375.0,0.132,Intermediate fresh
+1432443.0,0.132,Intermediate fresh
+1565522.0,0.036000000000000004,Intermediate fresh
+1565590.0,0.136,Intermediate fresh
+1565661.0,0.136,Intermediate fresh
+1565728.0,0.136,Intermediate fresh
+1565798.0,0.138,Intermediate fresh
+1565865.0,0.136,Intermediate fresh
+1642748.0,0.228,Intermediate fresh
+1642813.0,0.134,Intermediate fresh
+1642881.0,0.134,Intermediate fresh
+1642947.0,0.134,Intermediate fresh
+1720174.0,0.228,Intermediate fresh
+1720240.0,0.138,Intermediate fresh
+1720309.0,0.138,Intermediate fresh
+1720388.0,0.138,Intermediate fresh
+1813808.0,0.238,Intermediate fresh
+1813877.0,0.128,Intermediate fresh
+1813946.0,0.128,Intermediate fresh
+1814016.0,0.128,Intermediate fresh
+1913062.0,0.242,Intermediate fresh
+1913130.0,0.13,Intermediate fresh
+1913197.0,0.13,Intermediate fresh
+1913265.0,0.13,Intermediate fresh
+1993792.0,0.026000000000000002,Intermediate fresh
+1993858.0,0.128,Intermediate fresh
+1993925.0,0.128,Intermediate fresh
+1993994.0,0.128,Intermediate fresh
+1994065.0,0.128,Intermediate fresh
+2064039.0,0.038,Intermediate fresh
+2064104.0,0.132,Intermediate fresh
+2064173.0,0.134,Intermediate fresh
+2064240.0,0.134,Intermediate fresh
+2064313.0,0.134,Intermediate fresh
+2064382.0,0.134,Intermediate fresh
+2064449.0,0.134,Intermediate fresh
+2064530.0,0.134,Intermediate fresh
+2064595.0,0.134,Intermediate fresh
+2172797.0,0.026000000000000002,Intermediate fresh
+2172870.0,0.128,Intermediate fresh
+2172936.0,0.128,Intermediate fresh
+2173003.0,0.128,Intermediate fresh
+2173072.0,0.128,Intermediate fresh
+2173141.0,0.126,Intermediate fresh
+2173212.0,0.128,Intermediate fresh
+2173326.0,0.12000000000000001,Intermediate fresh
+2174552.0,0.226,Intermediate fresh
+2257933.0,0.236,Rotten
+2257999.0,0.126,Rotten
+2258064.0,0.126,Rotten
+2258132.0,0.126,Rotten
+2258201.0,0.126,Rotten
+2258267.0,0.126,Rotten
+2258334.0,0.126,Rotten
+2258403.0,0.126,Rotten
+2258472.0,0.126,Rotten
+2258539.0,0.126,Rotten
+2398212.0,0.026000000000000002,Rotten
+2398278.0,0.12200000000000001,Rotten
+2398345.0,0.12200000000000001,Rotten
+2398411.0,0.12200000000000001,Rotten
+2398484.0,0.12200000000000001,Rotten
+2398550.0,0.12200000000000001,Rotten
+2398618.0,0.12200000000000001,Rotten

@@ -1,0 +1,64 @@
+# {"dataset": "P8", "name": "carrot3_mq135", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "mq135", "time_origin_utc": "2025-10-08T16:26:48+00:00", "source_file": "mq135-gas-carrot.csv", "target_may_vary": true}}
+time,mq135,target_label
+0.0,0.188,Fresh
+76.0,0.184,Fresh
+150.0,0.186,Fresh
+219.0,0.184,Fresh
+288.0,0.184,Fresh
+359.0,0.186,Fresh
+430.0,0.19,Fresh
+502.0,0.192,Fresh
+69296.0,0.17200000000000001,Fresh
+69362.0,0.17200000000000001,Fresh
+69429.0,0.17200000000000001,Fresh
+69499.0,0.17200000000000001,Fresh
+69568.0,0.17200000000000001,Fresh
+69635.0,0.17200000000000001,Fresh
+69707.0,0.17200000000000001,Fresh
+149873.0,0.178,Intermediate fresh
+149941.0,0.176,Intermediate fresh
+150009.0,0.176,Intermediate fresh
+150076.0,0.176,Intermediate fresh
+150142.0,0.17400000000000002,Intermediate fresh
+150213.0,0.17200000000000001,Intermediate fresh
+235493.0,0.176,Intermediate fresh
+235562.0,0.178,Intermediate fresh
+235632.0,0.18,Intermediate fresh
+235701.0,0.18,Intermediate fresh
+235767.0,0.178,Intermediate fresh
+235833.0,0.178,Intermediate fresh
+318891.0,0.176,Intermediate fresh
+318960.0,0.186,Intermediate fresh
+319026.0,0.19,Intermediate fresh
+319093.0,0.196,Intermediate fresh
+319159.0,0.198,Intermediate fresh
+319223.0,0.2,Intermediate fresh
+319295.0,0.20400000000000001,Intermediate fresh
+407224.0,0.192,Intermediate fresh
+407291.0,0.214,Intermediate fresh
+407356.0,0.224,Intermediate fresh
+407426.0,0.232,Intermediate fresh
+407493.0,0.23600000000000002,Intermediate fresh
+407560.0,0.242,Intermediate fresh
+407628.0,0.244,Intermediate fresh
+493771.0,0.202,Rotten
+493838.0,0.252,Rotten
+493906.0,0.28800000000000003,Rotten
+493985.0,0.308,Rotten
+494056.0,0.32,Rotten
+494140.0,0.334,Rotten
+494242.0,0.356,Rotten
+580917.0,0.19,Rotten
+580985.0,0.264,Rotten
+581051.0,0.298,Rotten
+581118.0,0.354,Rotten
+581183.0,0.376,Rotten
+581248.0,0.38,Rotten
+686202.0,0.216,Rotten
+686273.0,0.312,Rotten
+686365.0,0.384,Rotten
+686442.0,0.438,Rotten
+686515.0,0.452,Rotten
+686599.0,0.494,Rotten
+686696.0,0.508,Rotten
+686777.0,0.518,Rotten

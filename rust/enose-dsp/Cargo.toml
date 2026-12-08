@@ -1,0 +1,15 @@
+[package]
+name = "enose-dsp"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "enose_dsp_rust"
+crate-type = ["cdylib"]
+
+[features]
+default = []
+extension-module = ["pyo3/extension-module"]
+
+[dependencies]
+pyo3 = { version = "0.27", features = ["abi3-py310"] }

@@ -1,0 +1,26 @@
+﻿\section{Hasil}
+Akurasi terbaik pada hasil terukur adalah \NumBestAccuracy{} $\pm$ \NumBestStd{} pada $T=$\NumBestT{} s, fitur \NumBestFeature{}, model \NumBestModel{}, dan kompensasi dinamis \NumBestCompensation{}. Akurasi mayoritas adalah \NumMajorityAccuracy{}. Nilai ini berasal langsung dari metrics.json, dan tidak disetarakan dengan referensi modul sebagai target.
+
+Gambar\ref{fig:k} menunjukkan akurasi rata-rata hasil DFT yang dipadankan dengan $K$ terpilih oleh fold. Gambar\ref{fig:t} memperlihatkan perubahan akurasi terhadap waktu pengamatan untuk konfigurasi DFT k-NN tanpa kompensasi. Gambar\ref{fig:cm} memperlihatkan confusion matrix pada $T=30$ s untuk konfigurasi yang dinyatakan pada judul.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.82\linewidth]{../results/figures/07_k_accuracy.pdf}
+\caption{Akurasi rata-rata hasil DFT terhadap bin $K$ terpilih oleh fold.}
+\label{fig:k}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.82\linewidth]{../results/figures/08_t_accuracy.pdf}
+\caption{Akurasi DFT k-NN tanpa kompensasi terhadap waktu pengamatan. Bar adalah standard deviation antar fold.}
+\label{fig:t}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.82\linewidth]{../results/figures/09_confusion_matrix.pdf}
+\caption{Confusion matrix P3 pada $T=30$ s untuk DFT k-NN tanpa kompensasi.}
+\label{fig:cm}
+\end{figure}
+

@@ -1,0 +1,6 @@
+\section{Kesimpulan}
+Pipeline P3 telah menggabungkan baseline, median/Savitzky-Golay/Butterworth, FFT/Welch/STFT, fitur waktu dan DFT, serta validasi nested 5-fold. Kanal temperatur dikeluarkan dari fitur utama. Akurasi terukur, bukan referensi target, dilaporkan langsung dari metrics.json bersama standard deviation dan baseline mayoritas.
+
+Implementasi perangkat lunak tersedia sebagai modul Python, binding Rust untuk operasi tertentu, dashboard PySide6/QML, sembilan script Gnuplot, dan pipeline reproduksi run\_all.py. Verifikasi lebih lanjut perlu metadata experimental unit, analisis batch drift, dan pengujian real-time yang tidak memakai masa depan.
+
+Metode convolution, filter, Welch, dan machine learning mengikuti referensi implementasi digital processing dan scikit-learn/SciPy~\cite{oppenheim2010,welch1967,virtanen2020,scikit2026}.

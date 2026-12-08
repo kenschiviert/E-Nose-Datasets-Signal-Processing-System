@@ -1,0 +1,61 @@
+# {"dataset": "P8", "name": "carrot9_tgs2602", "label": null, "axis": "time", "axis_unit": "s", "fs_hz": null, "meta": {"sensor_type": "tgs2602", "time_origin_utc": "2025-10-08T17:22:05+00:00", "source_file": "tgs2602-gas-carrot.csv", "target_may_vary": true}}
+time,tgs2602,target_label
+0.0,0.036000000000000004,Fresh
+73.0,0.036000000000000004,Fresh
+137.0,0.036000000000000004,Fresh
+209.0,0.036000000000000004,Fresh
+277.0,0.036000000000000004,Fresh
+343.0,0.036000000000000004,Fresh
+68800.0,0.038,Fresh
+68865.0,0.038,Fresh
+68936.0,0.038,Fresh
+69001.0,0.036000000000000004,Fresh
+69069.0,0.036000000000000004,Fresh
+69134.0,0.036000000000000004,Fresh
+69209.0,0.038,Fresh
+69273.0,0.038,Fresh
+69342.0,0.038,Fresh
+150410.0,0.04,Intermediate fresh
+150475.0,0.04,Intermediate fresh
+150542.0,0.04,Intermediate fresh
+150607.0,0.04,Intermediate fresh
+150678.0,0.04,Intermediate fresh
+150752.0,0.04,Intermediate fresh
+246674.0,0.04,Intermediate fresh
+246740.0,0.044,Intermediate fresh
+246810.0,0.042,Intermediate fresh
+246874.0,0.04,Intermediate fresh
+246964.0,0.042,Intermediate fresh
+247039.0,0.042,Intermediate fresh
+321415.0,0.044,Intermediate fresh
+321482.0,0.048,Intermediate fresh
+321547.0,0.048,Intermediate fresh
+321619.0,0.052000000000000005,Intermediate fresh
+321684.0,0.05,Intermediate fresh
+321753.0,0.05,Intermediate fresh
+410321.0,0.038,Intermediate fresh
+410390.0,0.052000000000000005,Intermediate fresh
+410455.0,0.052000000000000005,Intermediate fresh
+410522.0,0.048,Intermediate fresh
+410586.0,0.052000000000000005,Intermediate fresh
+410660.0,0.052000000000000005,Intermediate fresh
+497122.0,0.044,Rotten
+497187.0,0.07200000000000001,Rotten
+497254.0,0.074,Rotten
+497319.0,0.078,Rotten
+497389.0,0.078,Rotten
+497464.0,0.08,Rotten
+587591.0,0.04,Rotten
+587658.0,0.064,Rotten
+587667.0,0.07,Rotten
+587735.0,0.068,Rotten
+587806.0,0.066,Rotten
+587872.0,0.07200000000000001,Rotten
+587940.0,0.076,Rotten
+588005.0,0.07200000000000001,Rotten
+588081.0,0.076,Rotten
+588147.0,0.084,Rotten
+588215.0,0.062,Rotten
+692707.0,0.054,Rotten
+692773.0,0.074,Rotten
+692840.0,0.08600000000000001,Rotten

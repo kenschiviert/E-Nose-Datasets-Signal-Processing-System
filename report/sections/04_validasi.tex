@@ -1,0 +1,6 @@
+\section{Desain Validasi}
+Pemotongan dilakukan ke $T$ detik sebelum filtering dan ekstraksi fitur. Untuk setiap fold training, scaling dan pemilihan $k$ atau $K$ dilakukan pada fold training. Outer validation memakai stratified 5-fold dengan seed 42. Inner validation memakai stratified 3-fold.
+
+Fitur waktu terdiri dari peak, area, max slope, dan steady state untuk setiap kanal. Fitur DFT memakai magnitudo $K\in\{8,16,32\}$ bin yang dipilih lewat inner CV. Model adalah k-NN dengan kandidat $k\in\{3,5,7\}$ dan LDA dengan LSQR shrinkage auto. Akurasi mayoritas dihitung sebagai pembanding baseline.
+
+Validasi yang tersedia bersifat stratified, bukan group-fold berdasarkan experimental unit karena metadata unit eksperimen tidak tersedia secara tegas. Keputusan $T$ bersifat offline untuk zero-phase dan centred Savitzky-Golay: filter tersebut dapat menggunakan sampel masa depan di dalam rekaman yang dipotong sampai $T$.
